@@ -101,6 +101,16 @@
 </div>
 
 <div class="card">
+    <script>
+function searchTopics() {
+ let value = document.getElementById("search").value.toLowerCase();
+ let cards = document.querySelectorAll(".card");
+
+ cards.forEach(function(card) {
+  card.style.display = card.innerText.toLowerCase().includes(value) ? "block" : "none";
+ });
+}
+    </script>
     <h2>Electronics</h2>
     <p>Explore Robotics, IoT and Embedded Systems.</p>
 </div>
