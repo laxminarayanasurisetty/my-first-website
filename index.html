@@ -1,63 +1,128 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Tech World</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech World</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            background: #2563eb;
-            padding: 25px;
-        }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    line-height: 1.6;
+}
 
-        nav {
-            background: #1e293b;
-            padding: 15px;
-        }
+header {
+    background: #2563eb;
+    padding: 25px;
+    text-align: center;
+}
 
-        nav a {
-            color: white;
-            margin: 10px;
-            text-decoration: none;
-        }
+header h1 {
+    margin: 0;
+}
 
-        .hero {
-            padding: 60px 20px;
-        }
+nav {
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
 
-        .hero h1 {
-            font-size: 40px;
-            color: #38bdf8;
-        }
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
 
-        .card {
-            background: #1e293b;
-            margin: 20px;
-            padding: 25px;
-            border-radius: 12px;
-        }
+nav a:hover {
+    color: #38bdf8;
+}
 
-        button {
-            background: #2563eb;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+}
 
-        footer {
-            background: #020617;
-            padding: 20px;
-        }
-    </style>
+.hero h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#search {
+    width: 90%;
+    max-width: 500px;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.card {
+    background: #1e293b;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 900px;
+    width: 90%;
+    text-align: left;
+}
+
+.card h2 {
+    color: #38bdf8;
+    text-align: center;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-top: 25px;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+pre {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    color: #38bdf8;
+}
+
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 6px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -70,114 +135,621 @@
 <nav>
     <a href="#home">Home</a>
     <a href="#ai">AI</a>
-    <a href="#coding">Coding</a>
-    <a href="#contact">Contact</a>
+    <a href="#coding">Programming</a>
+    <a href="#electronics">Electronics</a>
 </nav>
-    <div style="padding:20px;">
-    <input
-        type="text"
-        id="search"
-        placeholder="Search Technology..."
-        onkeyup="searchTopics()"
-    >
-    </div>
 
 <section class="hero" id="home">
     <h1>Welcome to Tech World</h1>
     <p>Learn Technology, Programming and Innovation.</p>
-    <button onclick="alert('Welcome to Tech World!')">
-        Explore Now
-    </button>
+    <a href="#ai">
+        <button>Explore Now</button>
+    </a>
 </section>
 
-<div class="card" id="ai">
-    <h2>Artificial Intelligence</h2>
-    <p>Learn Artificial Intelligence from basics to practical applications.</p>
-
-    <h3>1. Introduction to AI</h3>
-    <div class="card" id="coding">
-    <h2>Programming</h2>
-    <p>Learn programming from basics to practical applications.</p>
-
-    <h3>1. What is Programming?</h3>
-    <p>Programming is the process of writing instructions
-    that tell a computer what to do.</p>
-
-    <h3>2. Programming Languages</h3>
-    <ul>
-        <li>Python</li>
-        <li>Java</li>
-        <li>C Programming</li>
-        <li>JavaScript</li>
-    </ul>
-
-    <h3>3. Basic Programming Concepts</h3>
-    <ul>
-        <li>Variables</li>
-        <li>Data Types</li>
-        <li>Operators</li>
-        <li>Loops</li>
-        <li>Functions</li>
-    </ul>
-
-    <h3>4. First Python Program</h3>
-    <pre><code>print("Hello, World!")</code></pre>
-
-    <h3>5. Practical Applications</h3>
-    <ul>
-        <li>Website Development</li>
-        <li>Mobile Applications</li>
-        <li>Software Development</li>
-        <li>Automation</li>
-    </ul>
-    </div>
-    <ul>
-        <li>Narrow AI</li>
-        <li>General AI</li>
-        <li>Super AI (Theoretical)</li>
-    </ul>
-
-    <h3>3. Applications of AI</h3>
-    <ul>
-        <li>Healthcare</li>
-        <li>Education</li>
-        <li>Robotics</li>
-        <li>Self-driving technology</li>
-        <li>Natural Language Processing</li>
-    </ul>
-
-    <h3>4. AI vs Machine Learning</h3>
-    <p>AI is the broader concept of intelligent machines.
-    Machine Learning is a part of AI that learns from data.</p>
-
-    <h3>5. Practical Example</h3>
-    <p>Chatbots use AI to understand questions and generate responses.</p>
+<div style="text-align:center; padding:20px;">
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Technology..."
+        onkeyup="searchTopics()">
 </div>
+
+<!-- ARTIFICIAL INTELLIGENCE -->
+
+<div class="card" id="ai">
+
+<h2>Artificial Intelligence</h2>
+<p>Learn Artificial Intelligence from basics to practical applications.</p>
+
+<h3>1. Introduction to AI</h3>
+<p>
+Artificial Intelligence (AI) is a branch of computer science
+that enables machines to perform tasks that normally require
+human intelligence.
+</p>
+
+<h3>2. Types of AI</h3>
+<ul>
+<li>Narrow AI</li>
+<li>General AI</li>
+<li>Super AI (Theoretical)</li>
+</ul>
+
+<h3>3. Important AI Technologies</h3>
+<ul>
+<li>Machine Learning</li>
+<li>Deep Learning</li>
+<li>Natural Language Processing</li>
+<li>Computer Vision</li>
+<li>Generative AI</li>
+</ul>
+
+<h3>4. Applications of AI</h3>
+<ul>
+<li>Healthcare</li>
+<li>Education</li>
+<li>Robotics</li>
+<li>Banking</li>
+<li>Transportation</li>
+</ul>
+
+<h3>5. AI vs Machine Learning</h3>
+<p>
+Artificial Intelligence is the broader concept of intelligent
+machines. Machine Learning is a part of AI that allows systems
+to learn patterns from data.
+</p>
+
+<h3>6. Practical Example</h3>
+<p>
+Chatbots use AI and language technologies to understand
+questions and generate useful responses.
+</p>
+
+<h3>7. Mini Project Ideas</h3>
+<ul>
+<li>Simple FAQ Chatbot</li>
+<li>AI Study Assistant</li>
+<li>Text Summarizer</li>
+</ul>
+
+</div>
+
+<!-- PROGRAMMING -->
 
 <div class="card" id="coding">
-    <h2>Programming</h2>
-    <p>Learn Python, HTML, CSS and JavaScript.</p>
+
+<h2>Programming</h2>
+<p>Learn coding from basic concepts to practical applications.</p>
+
+<h3>1. What is Programming?</h3>
+<p>
+Programming is the process of writing instructions
+that tell a computer what to do.
+</p>
+
+<h3>2. Popular Programming Languages</h3>
+<ul>
+<li>Python</li>
+<li>Java</li>
+<li>C Programming</li>
+<li>JavaScript</li>
+</ul>
+
+<h3>3. Basic Programming Concepts</h3>
+<ul>
+<li>Variables</li>
+<li>Data Types</li>
+<li>Operators</li>
+<li>Conditions</li>
+<li>Loops</li>
+<li>Functions</li>
+</ul>
+
+<h3>4. First Python Program</h3>
+<pre><code>print("Hello, World!")</code></pre>
+
+<p>This program displays Hello, World! on the screen.</p>
+
+<h3>5. Example: Variables in Python</h3>
+<pre><code>name = "Tech World"
+year = 2026
+
+print(name)
+print(year)</code></pre>
+
+<h3>6. Applications of Programming</h3>
+<ul>
+<li>Website Development</li>
+<li>Mobile Applications</li>
+<li>Software Development</li>
+<li>Game Development</li>
+<li>Automation</li>
+</ul>
+
+<h3>7. Mini Project Ideas</h3>
+<ul>
+<li>Simple Calculator</li>
+<li>Digital Clock</li>
+<li>Personal Portfolio Website</li>
+<li>To-Do List</li>
+</ul>
+
 </div>
 
-<div class="card">
-    <script>
-function searchTopics() {
- let value = document.getElementById("search").value.toLowerCase();
- let cards = document.querySelectorAll(".card");
+<!-- ELECTRONICS -->
 
- cards.forEach(function(card) {
-  card.style.display = card.innerText.toLowerCase().includes(value) ? "block" : "none";
- });
-}
-    </script>
-    <h2>Electronics</h2>
-    <p>Explore Robotics, IoT and Embedded Systems.</p>
+<div class="card" id="electronics">
+
+<h2>Electronics</h2>
+<p>Explore Electronics, Robotics, IoT and Embedded Systems.</p>
+
+<h3>1. Introduction to Electronics</h3>
+<p>
+Electronics is the branch of science and engineering
+that deals with the flow and control of electric current
+using electronic components.
+</p>
+
+<h3>2. Basic Electronic Components</h3>
+<ul>
+<li>Resistor</li>
+<li>Capacitor</li>
+<li>Diode</li>
+<li>Transistor</li>
+<li>LED</li>
+<li>Integrated Circuit (IC)</li>
+</ul>
+
+<h3>3. Analog and Digital Electronics</h3>
+<p>
+Analog electronics deals with continuously varying signals.
+Digital electronics works with discrete values, commonly
+represented by 0 and 1.
+</p>
+
+<h3>4. Microprocessor</h3>
+<p>
+A microprocessor is a programmable processing unit
+that performs arithmetic and logical operations.
+</p>
+
+<h3>5. Microcontroller</h3>
+<p>
+A microcontroller is a compact integrated circuit
+that generally includes a processor, memory and
+input/output peripherals.
+</p>
+
+<h3>6. Internet of Things (IoT)</h3>
+<p>
+IoT connects physical devices to the internet
+so they can collect and exchange data.
+</p>
+
+<h3>7. Robotics and Embedded Systems</h3>
+<ul>
+<li>Introduction to Robotics</li>
+<li>Sensors and Actuators</li>
+<li>Embedded Systems Basics</li>
+<li>Arduino Fundamentals</li>
+<li>Automation</li>
+</ul>
+
+<h3>8. Mini Project Ideas</h3>
+<ul>
+<li>Temperature Monitoring System</li>
+<li>Automatic Street Light Concept</li>
+<li>IoT Weather Monitoring</li>
+<li>Sensor-Based Projects</li>
+</ul>
+
 </div>
 
 <footer id="contact">
-    <p>© 2026 Tech World</p>
+    <p>&copy; 2026 Tech World</p>
     <p>Learn Something New Every Day!</p>
 </footer>
 
+<script>
+function searchTopics() {
+
+    let value = document
+        .getElementById("search")
+        .value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card) {
+
+        card.style.display =
+            card.innerText.toLowerCase().includes(value)
+            ? "block"
+            : "none";
+
+    });
+
+}
+</script>
+
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech World</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #2563eb;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#search {
+    width: 90%;
+    max-width: 500px;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.card {
+    background: #1e293b;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 900px;
+    width: 90%;
+    text-align: left;
+}
+
+.card h2 {
+    color: #38bdf8;
+    text-align: center;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-top: 25px;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+pre {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    color: #38bdf8;
+}
+
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TECH WORLD</h1>
+    <p>Explore the Future of Technology</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#ai">AI</a>
+    <a href="#coding">Programming</a>
+    <a href="#electronics">Electronics</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Welcome to Tech World</h1>
+    <p>Learn Technology, Programming and Innovation.</p>
+    <a href="#ai">
+        <button>Explore Now</button>
+    </a>
+</section>
+
+<div style="text-align:center; padding:20px;">
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Technology..."
+        onkeyup="searchTopics()">
+</div>
+
+<!-- ARTIFICIAL INTELLIGENCE -->
+
+<div class="card" id="ai">
+
+<h2>Artificial Intelligence</h2>
+<p>Learn Artificial Intelligence from basics to practical applications.</p>
+
+<h3>1. Introduction to AI</h3>
+<p>
+Artificial Intelligence (AI) is a branch of computer science
+that enables machines to perform tasks that normally require
+human intelligence.
+</p>
+
+<h3>2. Types of AI</h3>
+<ul>
+<li>Narrow AI</li>
+<li>General AI</li>
+<li>Super AI (Theoretical)</li>
+</ul>
+
+<h3>3. Important AI Technologies</h3>
+<ul>
+<li>Machine Learning</li>
+<li>Deep Learning</li>
+<li>Natural Language Processing</li>
+<li>Computer Vision</li>
+<li>Generative AI</li>
+</ul>
+
+<h3>4. Applications of AI</h3>
+<ul>
+<li>Healthcare</li>
+<li>Education</li>
+<li>Robotics</li>
+<li>Banking</li>
+<li>Transportation</li>
+</ul>
+
+<h3>5. AI vs Machine Learning</h3>
+<p>
+Artificial Intelligence is the broader concept of intelligent
+machines. Machine Learning is a part of AI that allows systems
+to learn patterns from data.
+</p>
+
+<h3>6. Practical Example</h3>
+<p>
+Chatbots use AI and language technologies to understand
+questions and generate useful responses.
+</p>
+
+<h3>7. Mini Project Ideas</h3>
+<ul>
+<li>Simple FAQ Chatbot</li>
+<li>AI Study Assistant</li>
+<li>Text Summarizer</li>
+</ul>
+
+</div>
+
+<!-- PROGRAMMING -->
+
+<div class="card" id="coding">
+
+<h2>Programming</h2>
+<p>Learn coding from basic concepts to practical applications.</p>
+
+<h3>1. What is Programming?</h3>
+<p>
+Programming is the process of writing instructions
+that tell a computer what to do.
+</p>
+
+<h3>2. Popular Programming Languages</h3>
+<ul>
+<li>Python</li>
+<li>Java</li>
+<li>C Programming</li>
+<li>JavaScript</li>
+</ul>
+
+<h3>3. Basic Programming Concepts</h3>
+<ul>
+<li>Variables</li>
+<li>Data Types</li>
+<li>Operators</li>
+<li>Conditions</li>
+<li>Loops</li>
+<li>Functions</li>
+</ul>
+
+<h3>4. First Python Program</h3>
+<pre><code>print("Hello, World!")</code></pre>
+
+<p>This program displays Hello, World! on the screen.</p>
+
+<h3>5. Example: Variables in Python</h3>
+<pre><code>name = "Tech World"
+year = 2026
+
+print(name)
+print(year)</code></pre>
+
+<h3>6. Applications of Programming</h3>
+<ul>
+<li>Website Development</li>
+<li>Mobile Applications</li>
+<li>Software Development</li>
+<li>Game Development</li>
+<li>Automation</li>
+</ul>
+
+<h3>7. Mini Project Ideas</h3>
+<ul>
+<li>Simple Calculator</li>
+<li>Digital Clock</li>
+<li>Personal Portfolio Website</li>
+<li>To-Do List</li>
+</ul>
+
+</div>
+
+<!-- ELECTRONICS -->
+
+<div class="card" id="electronics">
+
+<h2>Electronics</h2>
+<p>Explore Electronics, Robotics, IoT and Embedded Systems.</p>
+
+<h3>1. Introduction to Electronics</h3>
+<p>
+Electronics is the branch of science and engineering
+that deals with the flow and control of electric current
+using electronic components.
+</p>
+
+<h3>2. Basic Electronic Components</h3>
+<ul>
+<li>Resistor</li>
+<li>Capacitor</li>
+<li>Diode</li>
+<li>Transistor</li>
+<li>LED</li>
+<li>Integrated Circuit (IC)</li>
+</ul>
+
+<h3>3. Analog and Digital Electronics</h3>
+<p>
+Analog electronics deals with continuously varying signals.
+Digital electronics works with discrete values, commonly
+represented by 0 and 1.
+</p>
+
+<h3>4. Microprocessor</h3>
+<p>
+A microprocessor is a programmable processing unit
+that performs arithmetic and logical operations.
+</p>
+
+<h3>5. Microcontroller</h3>
+<p>
+A microcontroller is a compact integrated circuit
+that generally includes a processor, memory and
+input/output peripherals.
+</p>
+
+<h3>6. Internet of Things (IoT)</h3>
+<p>
+IoT connects physical devices to the internet
+so they can collect and exchange data.
+</p>
+
+<h3>7. Robotics and Embedded Systems</h3>
+<ul>
+<li>Introduction to Robotics</li>
+<li>Sensors and Actuators</li>
+<li>Embedded Systems Basics</li>
+<li>Arduino Fundamentals</li>
+<li>Automation</li>
+</ul>
+
+<h3>8. Mini Project Ideas</h3>
+<ul>
+<li>Temperature Monitoring System</li>
+<li>Automatic Street Light Concept</li>
+<li>IoT Weather Monitoring</li>
+<li>Sensor-Based Projects</li>
+</ul>
+
+</div>
+
+<footer id="contact">
+    <p>&copy; 2026 Tech World</p>
+    <p>Learn Something New Every Day!</p>
+</footer>
+
+<script>
+function searchTopics() {
+
+    let value = document
+        .getElementById("search")
+        .value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card) {
+
+        card.style.display =
+            card.innerText.toLowerCase().includes(value)
+            ? "block"
+            : "none";
+
+    });
+
+}
+</script>
+
+</body>
+</html>
+
