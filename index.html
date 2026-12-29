@@ -591,5 +591,13 @@ so they can collect and exchange data.
 <button id="backToTop" onclick="scrollToTop()">
     ↑
 </button>
+    
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+    
 </body>
 </html>
