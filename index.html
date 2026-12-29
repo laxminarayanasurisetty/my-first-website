@@ -100,20 +100,22 @@ nav a:hover {
     background: #ffffff;
     transform: translateY(-3px);
 }
-    
+
 
 .card {
     background: #1e293b;
-    margin: 25px auto;
     padding: 25px;
-    border-radius: 12px;
-    max-width: 900px;
-    width: 90%;
-    text-align: left;
-    scroll-margin-top: 75px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+    transition: 0.3s;
 }
 
-.card h2 {
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+    
+    .card h2 {
     color: #38bdf8;
     text-align: center;
     font-size: 27px;
