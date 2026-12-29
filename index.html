@@ -179,12 +179,34 @@ footer {
     font-size: 17px;
 }
  
+
 .menu summary {
     list-style: none;
     cursor: pointer;
     font-size: 28px;
     padding: 10px 15px;
 }
+
+.menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu nav {
+    display: none;
+}
+
+.menu[open] nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.menu nav a {
+    color: white;
+    text-decoration: none;
+}
+    
 
 .menu summary::-webkit-details-marker {
     display: none;
