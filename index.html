@@ -663,6 +663,40 @@ so they can collect and exchange data.
     <p>Learn Something New Every Day!</p>
 
 </footer>
+<style>
+#backToTop {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  display: none;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 9999;
+}
+</style>
 
+<button id="backToTop">↑</button>
+
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+  backToTop.style.display =
+    window.scrollY > 300 ? "block" : "none";
+});
+
+backToTop.addEventListener("click", function() {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
+</script>
 </body>
 </html>
